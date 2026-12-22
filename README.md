@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:05050A,35:1E1B4B,70:4C1D95,100:7C5CFF&text=vinzee&fontColor=F4F4F6&fontSize=88&fontAlignY=42&desc=DEVELOPER%20%C2%B7%20BUILDER%20%C2%B7%20SCRIPT%20ENGINEER&descAlignY=62&descSize=13&descColor=A78BFA&animation=twinkling&stroke=7C5CFF&strokeWidth=1" width="100%" alt="vinzee — Developer, Builder, Script Engineer">
+<img src="https://raw.githubusercontent.com/xploitforceofficial-stack/xploitforceofficial-stack/main/vinzee-banner.svg" width="100%" alt="vinzee — Developer, Builder, Script Engineer">
 
 <br>
 
